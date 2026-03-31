@@ -1,0 +1,128 @@
+[
+  {
+    "ContainingType": "eBookStore.Api.Controller.CompanyServiceController",
+    "Method": "Get",
+    "RelativePath": "api/company",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eBookStore.Api.Controller.CompanyServiceController",
+    "Method": "Create",
+    "RelativePath": "api/company",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "eBookStore.Domain.Models.CompanyService.CompanyServiceDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eBookStore.Api.Controller.CompanyServiceController",
+    "Method": "Update",
+    "RelativePath": "api/company",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "eBookStore.Domain.Models.CompanyService.CompanyServiceDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eBookStore.Api.Controller.CompanyServiceController",
+    "Method": "Delete",
+    "RelativePath": "api/company",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eBookStore.Api.Controller.CompanyServiceController",
+    "Method": "GetAll",
+    "RelativePath": "api/company/getAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eBookStore.Api.Controller.HealthController",
+    "Method": "Get",
+    "RelativePath": "api/health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eBookStore.Api.Controller.ProductController",
+    "Method": "GetAllProducts",
+    "RelativePath": "api/product/getAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eBookStore.Api.Controller.RegisterController",
+    "Method": "Register",
+    "RelativePath": "api/reg",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uRegData",
+        "Type": "eBookStore.Domain.Models.User.UserRegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eBookStore.Api.Controller.AuthController",
+    "Method": "Auth",
+    "RelativePath": "api/session/auth",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "udata",
+        "Type": "eBookStore.Domain.Models.User.UserLoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

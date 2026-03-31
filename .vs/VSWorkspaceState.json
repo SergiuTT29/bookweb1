@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\eBookStore.Api",
+    "\\eBookStore.DataAccess",
+    "\\eBookStore.DataAccess\\Migrations",
+    "\\eBookStore.DataAccess\\Migrations\\CompanyService"
+  ],
+  "SelectedNode": "\\eBookStore.DataAccess\\Migrations\\CompanyService\\CompanyServiceContextModelSnapshot.cs",
+  "PreviewInSolutionExplorer": false
+}

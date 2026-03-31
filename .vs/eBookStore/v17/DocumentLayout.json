@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\2026\\G_RO\\eBookStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9015A46-0858-4964-A10A-CB2BBCF5A0E5}|eBookStore.DataAccess\\eBookStore.DataAccess.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.dataaccess\\migrations\\companyservice\\companyservicecontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9015A46-0858-4964-A10A-CB2BBCF5A0E5}|eBookStore.DataAccess\\eBookStore.DataAccess.csproj|solutionrelative:ebookstore.dataaccess\\migrations\\companyservice\\companyservicecontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81E5482C-928A-4C8C-B9EF-D8614A1E0624}|eBookStore.BusinessLayer\\eBookStore.BusinessLayer.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.businesslayer\\core\\companyserviceactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81E5482C-928A-4C8C-B9EF-D8614A1E0624}|eBookStore.BusinessLayer\\eBookStore.BusinessLayer.csproj|solutionrelative:ebookstore.businesslayer\\core\\companyserviceactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81E5482C-928A-4C8C-B9EF-D8614A1E0624}|eBookStore.BusinessLayer\\eBookStore.BusinessLayer.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.businesslayer\\structure\\companyserviceexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81E5482C-928A-4C8C-B9EF-D8614A1E0624}|eBookStore.BusinessLayer\\eBookStore.BusinessLayer.csproj|solutionrelative:ebookstore.businesslayer\\structure\\companyserviceexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9015A46-0858-4964-A10A-CB2BBCF5A0E5}|eBookStore.DataAccess\\eBookStore.DataAccess.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.dataaccess\\context\\companyservicecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9015A46-0858-4964-A10A-CB2BBCF5A0E5}|eBookStore.DataAccess\\eBookStore.DataAccess.csproj|solutionrelative:ebookstore.dataaccess\\context\\companyservicecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9015A46-0858-4964-A10A-CB2BBCF5A0E5}|eBookStore.DataAccess\\eBookStore.DataAccess.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.dataaccess\\context\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9015A46-0858-4964-A10A-CB2BBCF5A0E5}|eBookStore.DataAccess\\eBookStore.DataAccess.csproj|solutionrelative:ebookstore.dataaccess\\context\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92B8099-AE39-40B9-88C5-2EFAD63CDD2E}|eBookStore.Api\\eBookStore.Api.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.api\\controller\\companyservicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92B8099-AE39-40B9-88C5-2EFAD63CDD2E}|eBookStore.Api\\eBookStore.Api.csproj|solutionrelative:ebookstore.api\\controller\\companyservicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92B8099-AE39-40B9-88C5-2EFAD63CDD2E}|eBookStore.Api\\eBookStore.Api.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.api\\controller\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92B8099-AE39-40B9-88C5-2EFAD63CDD2E}|eBookStore.Api\\eBookStore.Api.csproj|solutionrelative:ebookstore.api\\controller\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81E5482C-928A-4C8C-B9EF-D8614A1E0624}|eBookStore.BusinessLayer\\eBookStore.BusinessLayer.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.businesslayer\\businesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81E5482C-928A-4C8C-B9EF-D8614A1E0624}|eBookStore.BusinessLayer\\eBookStore.BusinessLayer.csproj|solutionrelative:ebookstore.businesslayer\\businesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92B8099-AE39-40B9-88C5-2EFAD63CDD2E}|eBookStore.Api\\eBookStore.Api.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E92B8099-AE39-40B9-88C5-2EFAD63CDD2E}|eBookStore.Api\\eBookStore.Api.csproj|solutionrelative:ebookstore.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E92B8099-AE39-40B9-88C5-2EFAD63CDD2E}|eBookStore.Api\\eBookStore.Api.csproj|c:\\projects\\2026\\g_ro\\ebookstore\\ebookstore.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E92B8099-AE39-40B9-88C5-2EFAD63CDD2E}|eBookStore.Api\\eBookStore.Api.csproj|solutionrelative:ebookstore.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompanyServiceContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.DataAccess\\Migrations\\CompanyService\\CompanyServiceContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "eBookStore.DataAccess\\Migrations\\CompanyService\\CompanyServiceContextModelSnapshot.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.DataAccess\\Migrations\\CompanyService\\CompanyServiceContextModelSnapshot.cs",
+              "RelativeToolTip": "eBookStore.DataAccess\\Migrations\\CompanyService\\CompanyServiceContextModelSnapshot.cs",
+              "ViewState": "AgIAABYAAAAANDMzM7MSwCgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:04:27.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompanyServiceContext.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.DataAccess\\Context\\CompanyServiceContext.cs",
+              "RelativeDocumentMoniker": "eBookStore.DataAccess\\Context\\CompanyServiceContext.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.DataAccess\\Context\\CompanyServiceContext.cs",
+              "RelativeToolTip": "eBookStore.DataAccess\\Context\\CompanyServiceContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:51:06.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompanyServiceExecution.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.BusinessLayer\\Structure\\CompanyServiceExecution.cs",
+              "RelativeDocumentMoniker": "eBookStore.BusinessLayer\\Structure\\CompanyServiceExecution.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.BusinessLayer\\Structure\\CompanyServiceExecution.cs",
+              "RelativeToolTip": "eBookStore.BusinessLayer\\Structure\\CompanyServiceExecution.cs",
+              "ViewState": "AgIAABcAAADABgAAAAAtwCQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:45:54.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.Api\\Controller\\ProductController.cs",
+              "RelativeDocumentMoniker": "eBookStore.Api\\Controller\\ProductController.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.Api\\Controller\\ProductController.cs",
+              "RelativeToolTip": "eBookStore.Api\\Controller\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:41:24.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BusinessLogic.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.BusinessLayer\\BusinessLogic.cs",
+              "RelativeDocumentMoniker": "eBookStore.BusinessLayer\\BusinessLogic.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.BusinessLayer\\BusinessLogic.cs",
+              "RelativeToolTip": "eBookStore.BusinessLayer\\BusinessLogic.cs",
+              "ViewState": "AgIAAAUAAABANTMzM7MSwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:38:07.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CompanyServiceController.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.Api\\Controller\\CompanyServiceController.cs",
+              "RelativeDocumentMoniker": "eBookStore.Api\\Controller\\CompanyServiceController.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.Api\\Controller\\CompanyServiceController.cs",
+              "RelativeToolTip": "eBookStore.Api\\Controller\\CompanyServiceController.cs",
+              "ViewState": "AgIAAAsAAADgZmZmZiY3wB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:25:06.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompanyServiceActions.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.BusinessLayer\\Core\\CompanyServiceActions.cs",
+              "RelativeDocumentMoniker": "eBookStore.BusinessLayer\\Core\\CompanyServiceActions.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.BusinessLayer\\Core\\CompanyServiceActions.cs",
+              "RelativeToolTip": "eBookStore.BusinessLayer\\Core\\CompanyServiceActions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:24:40.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserContext.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.DataAccess\\Context\\UserContext.cs",
+              "RelativeDocumentMoniker": "eBookStore.DataAccess\\Context\\UserContext.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.DataAccess\\Context\\UserContext.cs",
+              "RelativeToolTip": "eBookStore.DataAccess\\Context\\UserContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T13:51:10.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "eBookStore.Api\\appsettings.json",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.Api\\appsettings.json",
+              "RelativeToolTip": "eBookStore.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T15:02:04.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.Api\\Program.cs",
+              "RelativeDocumentMoniker": "eBookStore.Api\\Program.cs",
+              "ToolTip": "C:\\Projects\\2026\\G_RO\\eBookStore\\eBookStore.Api\\Program.cs",
+              "RelativeToolTip": "eBookStore.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T15:02:01.931Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
